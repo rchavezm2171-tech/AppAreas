@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.AppAreas" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/unc_blue</item>
+        <item name="colorPrimaryVariant">@color/unc_blue_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/unc_accent</item>
+        <item name="android:statusBarColor">@color/unc_blue_dark</item>
+        <item name="android:windowBackground">@color/surface_bg</item>
+    </style>
+</resources>

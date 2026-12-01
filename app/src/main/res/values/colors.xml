@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="unc_blue">#154360</color>
+    <color name="unc_blue_dark">#0E2F44</color>
+    <color name="unc_accent">#2874A6</color>
+    <color name="surface_bg">#F7F9FC</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="border_gray">#CBD5E1</color>
+    <color name="divider_dark">#334155</color>
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#475569</color>
+    <color name="result_success">#0F5132</color>
+    <color name="result_error">#B91C1C</color>
+    <color name="white">#FFFFFF</color>
+</resources>
