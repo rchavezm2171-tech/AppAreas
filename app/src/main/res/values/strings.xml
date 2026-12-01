@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AppAreas</string>
+    <string name="titulo_principal">Áreas de Figuras Geométricas</string>
+    <string name="subtitulo_unc">UNC · Programación Aplicada III</string>
+    <string name="label_figura_geometrica">Figura Geométrica</string>
+    <string name="figura_cuadrado">Cuadrado</string>
+    <string name="figura_rectangulo">Rectángulo</string>
+    <string name="figura_triangulo">Triángulo</string>
+    <string name="figura_circulo">Círculo</string>
+    <string name="label_ancho">Ancho:</string>
+    <string name="label_alto">Alto:</string>
+    <string name="hint_valor">Ej. 10.0</string>
+    <string name="btn_calcular">Calcular</string>
+    <string name="label_area">Area:</string>
+    <string name="resultado_inicial">—</string>
+</resources>
